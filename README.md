@@ -473,8 +473,7 @@ flowchart TD
 
 | Role / Achievement | Organization / Event |
 |:---|:---|
-| Vice President | AI Club, PIEMR |
-| Technical Head | AI Club Technical Workshops |
+| Technical Head | AI Club, PIEMR |
 | Hackathon Organizer | CodeStorm Hackathon 2K26 |
 | Offline Round Shortlist | RIFT '26 Hackathon, Pune |
 | Technical Coordinator | Urjotsav 2K26 |
